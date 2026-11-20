@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TypeMaster - Test Your Typing Speed</title>
+
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/landingpage.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <h2>TypeMaster</h2>
+        </div>
+
+        <div class="nav-actions">
+          <button id="settings-button" type="button">Settings ⚙</button>
+
+          <div id="settings-dropdown" class="settings-dropdown">
+            <div class="setting-group">
+              <label for="theme-select">Theme</label>
+
+              <select id="theme-select">
+                <option value="light">Light</option>
+                <option value="dark">Dark</option>
+              </select>
+            </div>
+
+            <div class="setting-group">
+              <label for="duration-select">Test Duration</label>
+
+              <select id="duration-select">
+                <option value="30">30 seconds</option>
+                <option value="60" selected>60 seconds</option>
+                <option value="120">120 seconds</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="welcome-section">
+        <h1>Welcome to TypeMaster!</h1>
+
+        <p>
+          The perfect place to test your typing speed, improve your accuracy,
+          and become a faster typist. Challenge yourself and track your
+          progress!
+        </p>
+      </section>
+
+      <section class="registration-section">
+        <h2>Get Started</h2>
+
+        <p>Enter your information to begin your typing test.</p>
+
+        <form id="registration-form">
+          <div class="form-group">
+            <label for="fullname">Full Name</label>
+            <input
+              type="text"
+              id="fullname"
+              name="fullname"
+              placeholder="Enter your full name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter your email address"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="username">Username</label>
+            <input
+              type="text"
+              id="username"
+              name="username"
+              placeholder="Choose a username"
+              required
+            />
+          </div>
+
+          <button type="submit" id="start-test">Start Test</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

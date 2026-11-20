@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TypeMaster - Test Results</title>
+
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/results.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <a href="index.html">TypeMaster</a>
+        </div>
+
+        <div class="user-info">
+          <span id="username-display">Username</span>
+        </div>
+      </nav>
+    </header>
+
+    <main class="results-main">
+      <section class="results-intro">
+        <h1>Test Completed!</h1>
+        <p id="feedback-message">Great job! Here are your typing results.</p>
+      </section>
+
+      <section class="main-result">
+        <p>Your Typing Speed</p>
+
+        <div class="wpm-result">
+          <h2 id="final-wpm">0</h2>
+          <span>WPM</span>
+        </div>
+      </section>
+
+      <section class="results-statistics">
+        <div class="result-card">
+          <h2 id="final-accuracy">0%</h2>
+          <p>Accuracy</p>
+        </div>
+
+        <div class="result-card">
+          <h2 id="correct-characters">0</h2>
+          <p>Correct Characters</p>
+        </div>
+
+        <div class="result-card">
+          <h2 id="incorrect-characters">0</h2>
+          <p>Incorrect Characters</p>
+        </div>
+
+        <div class="result-card">
+          <h2 id="test-duration">60 sec</h2>
+          <p>Test Duration</p>
+        </div>
+      </section>
+
+      <section class="leaderboard-section">
+        <div class="leaderboard-header">
+          <h2>Leaderboard</h2>
+          <p>See how you compare with other players.</p>
+        </div>
+
+        <div class="leaderboard-table">
+          <div class="leaderboard-column-header">
+            <span>Rank</span>
+            <span>Username</span>
+            <span>WPM</span>
+          </div>
+
+          <ol id="leaderboard-list"></ol>
+        </div>
+      </section>
+
+      <section class="results-actions">
+        <a href="test.html" class="try-again-button"> Try Again </a>
+
+        <a href="index.html" class="home-button"> Back to Home </a>
+      </section>
+    </main>
+  </body>
+</html>

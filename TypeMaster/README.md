@@ -1,0 +1,1 @@
+This website was created using purely html, css, and javascript. The website is built with the intent to help it's users improve their typing speeds. The overall structure and all three pages were made using HTML. The css provided the styling and the javascript the funtionalit.

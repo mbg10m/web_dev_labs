@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TypeMaster - Typing Test</title>
+
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/test.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <a href="index.html">TypeMaster</a>
+        </div>
+
+        <div class="user-info">
+          <span id="username-display">Username</span>
+        </div>
+      </nav>
+    </header>
+
+    <main class="test-main">
+      <section class="test-intro">
+        <h1>Ready, set, type!</h1>
+
+        <p>
+          Type the paragraph below as accurately as possible. Your speed and
+          accuracy will be calculated in real time.
+        </p>
+      </section>
+
+      <section class="statistics">
+        <div class="stat-card">
+          <h2 id="timer">60</h2>
+          <p>Time Left (sec)</p>
+        </div>
+
+        <div class="stat-card">
+          <h2 id="wpm">0</h2>
+          <p>WPM</p>
+        </div>
+
+        <div class="stat-card">
+          <h2 id="accuracy">100%</h2>
+          <p>Accuracy</p>
+        </div>
+      </section>
+
+      <section class="typing-section">
+        <h2>Text to Type</h2>
+
+        <div id="text-display" class="text-display"></div>
+
+        <div class="typing-input-group">
+          <label for="typing-input">Start typing here</label>
+
+          <textarea
+            id="typing-input"
+            placeholder="Begin typing the paragraph above..."
+            spellcheck="false"
+            autocomplete="off"
+            autocapitalize="off"
+            disabled
+          ></textarea>
+        </div>
+      </section>
+
+      <section class="test-controls">
+        <p>
+          Test Duration:
+          <span id="duration-display">60 seconds</span>
+        </p>
+
+        <button type="button" id="restart-button">Restart Test</button>
+      </section>
+    </main>
+  </body>
+</html>
