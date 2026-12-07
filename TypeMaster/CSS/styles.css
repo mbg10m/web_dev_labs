@@ -1211,7 +1211,6 @@ main:not(.test-main):not(.results-main) {
   color: var(--text);
 }
 
-/* Header columns */
 .leaderboard-column-header,
 .leaderboard-row {
   display: grid;
