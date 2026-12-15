@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: chess-hub-api
+    runtime: node
+    plan: free
+    rootDir: chess app/server
+    buildCommand: npm install --include=dev && npx prisma generate && npm run build && npx prisma db push
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: chess-hub-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CLIENT_ORIGIN
+        value: http://localhost:5173
+
+databases:
+  - name: chess-hub-db
+    plan: free
